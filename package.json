@@ -1,0 +1,47 @@
+{
+  "name": "mindmap-studio",
+  "version": "1.0.0",
+  "description": "One Markdown, eight editorial themes — generate offline interactive HTML mindmaps, vector SVGs, posters, PNGs & PDFs. Standalone CLI + AI Agent Skill.",
+  "type": "module",
+  "license": "MIT",
+  "author": "UHEARME",
+  "bin": {
+    "mindmap-studio": "./scripts/build.mjs"
+  },
+  "exports": {
+    ".": "./scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test scripts/build.test.mjs",
+    "themes": "node scripts/build.mjs --list-themes"
+  },
+  "keywords": [
+    "mindmap",
+    "mind-map",
+    "markdown",
+    "markmap",
+    "svg",
+    "png",
+    "pdf",
+    "offline",
+    "cli",
+    "themes",
+    "visualization",
+    "knowledge-management",
+    "agent-skill",
+    "claude-skill",
+    "codex-skill",
+    "antigravity-skill"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UHEARME/mindmap-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/UHEARME/mindmap-studio/issues"
+  },
+  "homepage": "https://github.com/UHEARME/mindmap-studio#readme"
+}

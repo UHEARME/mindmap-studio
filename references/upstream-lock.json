@@ -1,0 +1,121 @@
+{
+  "sources": [
+    {
+      "repository": "https://github.com/galiacheng/mindmap-skills",
+      "commit": "51ccad0684fea02e25950a48ca2794dbd63e4d69",
+      "skill_sha256": "4c1635e4d7f681f7604c8d2e0cedce10c8a06515cc76e485bc1b74868ca7365a"
+    },
+    {
+      "repository": "https://github.com/imshaikot/render-visual-skill",
+      "commit": "8e4f66b05aa1f8c70a6c8f9ecfd7e3a78f365ba1",
+      "skill_sha256": "47ee09529df353c6b7959dcb47283b06a0d1289888fc7705957fc11ed9469de9"
+    }
+  ],
+  "imported_files": [
+    {
+      "path": "scripts/chrome.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "b422eb4b2e6a4435291d6639beadc6975961f0a1186b209f6f13bba7ef3f63d5",
+      "local_sha256": "344e5c7957734757788eabd6855837329fcfe466b73501f7744620dfc1f82317",
+      "change": "windowsHide true"
+    },
+    {
+      "path": "scripts/cli.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "8cadb7cc0e1fbb96f625c1c61cfb28def900aae1fa93e4125ffdeb26fc849a0c",
+      "local_sha256": "8cadb7cc0e1fbb96f625c1c61cfb28def900aae1fa93e4125ffdeb26fc849a0c",
+      "change": "unchanged"
+    },
+    {
+      "path": "scripts/gif.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "8dae607ea15bf95e80c966bc7aae2a59ad34c27269023ca8755aa47ba5c845e8",
+      "local_sha256": "8dae607ea15bf95e80c966bc7aae2a59ad34c27269023ca8755aa47ba5c845e8",
+      "change": "unchanged"
+    },
+    {
+      "path": "scripts/images.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "50ad54fe519c8797d5dd25c8213d4262bcdab48faf1ad53424d125a8f08986cf",
+      "local_sha256": "50ad54fe519c8797d5dd25c8213d4262bcdab48faf1ad53424d125a8f08986cf",
+      "change": "unchanged"
+    },
+    {
+      "path": "scripts/markup.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "312da39f4a7b3510c6d9c95c1c015aa9f547ee54810fc2cd7e866f0acbbe1d00",
+      "local_sha256": "312da39f4a7b3510c6d9c95c1c015aa9f547ee54810fc2cd7e866f0acbbe1d00",
+      "change": "unchanged"
+    },
+    {
+      "path": "scripts/parts.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "b75e52c720a31c28bf3d96aabb430e858256fbb939b054eb5f3b5a0731993953",
+      "local_sha256": "b75e52c720a31c28bf3d96aabb430e858256fbb939b054eb5f3b5a0731993953",
+      "change": "unchanged"
+    },
+    {
+      "path": "scripts/render.mjs",
+      "upstream": "render-visual",
+      "base_sha256": "a8c56b51539f6040a9f5cf9c6f7ddee95a0a9db3cb1e9281147148588685e81b",
+      "local_sha256": "a8c56b51539f6040a9f5cf9c6f7ddee95a0a9db3cb1e9281147148588685e81b",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/blueprint.css",
+      "upstream": "render-visual",
+      "base_sha256": "fda6f49f066f67d74684f3c1fdeed019576c5a390e4b7d7baf201f0ada4f588a",
+      "local_sha256": "fda6f49f066f67d74684f3c1fdeed019576c5a390e4b7d7baf201f0ada4f588a",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/ember.css",
+      "upstream": "render-visual",
+      "base_sha256": "6f7dfdca509e06a2645e925f3d8f8c1e4a7bd1b105f83e3f95f5e35697ea75d3",
+      "local_sha256": "6f7dfdca509e06a2645e925f3d8f8c1e4a7bd1b105f83e3f95f5e35697ea75d3",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/frost.css",
+      "upstream": "render-visual",
+      "base_sha256": "a1ecf1b29a65d9a3c6b63c1af2aa1679bd55381b0c6d40db05b7091d341fd5d3",
+      "local_sha256": "a1ecf1b29a65d9a3c6b63c1af2aa1679bd55381b0c6d40db05b7091d341fd5d3",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/neon.css",
+      "upstream": "render-visual",
+      "base_sha256": "36eae09de13ec534005e31f502df76976a1ba17555f92158afe5a9585b85f370",
+      "local_sha256": "36eae09de13ec534005e31f502df76976a1ba17555f92158afe5a9585b85f370",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/paper.css",
+      "upstream": "render-visual",
+      "base_sha256": "1c2e45d8bc64abecd47bf7a455f87b8c80885d6ede700ea0eb765538b16e3299",
+      "local_sha256": "1c2e45d8bc64abecd47bf7a455f87b8c80885d6ede700ea0eb765538b16e3299",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/sepia.css",
+      "upstream": "render-visual",
+      "base_sha256": "dfde01c2690a8e309c189e54c4fa440cf02fd6647d1e70fc804700ee3136b6df",
+      "local_sha256": "dfde01c2690a8e309c189e54c4fa440cf02fd6647d1e70fc804700ee3136b6df",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/slate.css",
+      "upstream": "render-visual",
+      "base_sha256": "48a934eb17fc2bab9e5f2cb3ebd36e4cdd0103f88fc6fbec5cfab74d03f07652",
+      "local_sha256": "48a934eb17fc2bab9e5f2cb3ebd36e4cdd0103f88fc6fbec5cfab74d03f07652",
+      "change": "unchanged"
+    },
+    {
+      "path": "themes/terminal.css",
+      "upstream": "render-visual",
+      "base_sha256": "4ddb6e2a37bcff3c90947ba0765ab0a93d50bd40e89fe96cef2711211775f56e",
+      "local_sha256": "4ddb6e2a37bcff3c90947ba0765ab0a93d50bd40e89fe96cef2711211775f56e",
+      "change": "unchanged"
+    }
+  ]
+}
