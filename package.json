@@ -1,7 +1,7 @@
 {
   "name": "mindmap-studio",
   "version": "1.0.0",
-  "description": "One Markdown, eight editorial themes — generate offline interactive HTML mindmaps, vector SVGs, posters, PNGs & PDFs. Standalone CLI + AI Agent Skill.",
+  "description": "Offline-first Markdown to mindmap publishing toolkit: generate 16:9 presentation diagrams, transparent PNG overlays, vector SVGs, PDFs, and searchable interactive HTML from a single source with 8 themes and 4 domain presets.",
   "type": "module",
   "license": "MIT",
   "author": "UHEARME",
